@@ -1,0 +1,26 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  /* Safe-area bawah untuk iPhone dengan home indicator */
+  padding: 28px 0 calc(28px + env(safe-area-inset-bottom, 0px));
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}
+
+.footer__top-link {
+  font-size: inherit;
+  color: inherit;
+  transition: color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.footer__top-link:hover {
+  color: var(--color-accent);
+}
